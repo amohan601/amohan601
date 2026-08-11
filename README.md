@@ -1,35 +1,87 @@
-## Hey there 👋, I'm [Anju!](https://github.com/amohan601/)
+# Hi, I'm Anju 👋
 
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white)](https://linkedin.com/in/anju-mohan)
-[![MyPortfolio Badge](https://img.shields.io/badge/-MyPortfolio-0e7333?style=flat-square&logo=MyPortfolio&logoColor=blue)](https://amohan601.github.io/)
+**Senior Cloud & Data Engineer moving into AI Engineering**
+Building the data infrastructure AI runs on — and now the AI systems themselves.
 
-### Glad to see you here! 
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white)](https://linkedin.com/in/anju-mohan)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-0e7333?style=flat-square&logo=github&logoColor=white)](https://amohan601.github.io/)
 
-I'm Anju, a Senior backend engineer with application , cloud, and data pipeline experience with HCSC</p>
+---
 
-<p> My profile summary </p>
-Senior engineering professional with 10+ years of experience designing and delivering scalable AWS cloud-native applications, distributed microservices, and enterprise data platforms. Strong expertise in AWS-based architecture, event-driven systems, and large-scale ETL pipelines (batch and streaming). Proven ability to lead cross-functional teams to deliver secure, high-performance solutions aligned with enterprise standards, regulatory requirements, and operational excellence.
+## About
 
-My passion extends to understanding and solving problems within the big data and machine learning domains. I bring valuable experience in Supervised learning, Unsupervised learning, and Reinforcement learning, gained through involvement in academic research projects. Proficient in Python, Numpy, Sklearn, Pandas, and various Machine Learning tools, I am dedicated to driving innovation and contributing expertise to both software development and machine learning realms.
+Senior engineer with 10+ years designing large-scale, cloud-native data and application systems — real-time Kafka streaming pipelines, AWS serverless orchestration, and enterprise-scale ETL, mostly in regulated healthcare.
 
-I excel in seamlessly transitioning into the field of machine learning, leveraging my strong foundation in software engineering. My goal is to contribute to groundbreaking solutions, bridging the gap between software development and the exciting realm of machine learning.
+For the past year I've been applying that foundation to AI: multi-agent orchestration with **LangChain**, **LangGraph**, **retrieval-augmented generation (RAG)** over vector stores, tool-calling agents, and structured LLM output. My focus now is productionizing LLM systems — deployment, evaluation, and observability.
 
+- 🏥 Currently: Senior Cloud & Data Engineer @ HCSC
+- 🎓 Georgia Tech — <!-- CONFIRM: e.g. "M.S., Machine Learning" if accurate; otherwise "Georgia Tech Alum" -->
+- ☁️ AWS Certified
+- 🔭 Currently learning —  MCP & A2A protocols · Agentic RAG · multi-agent patterns (Supervisor · Swarm · Mesh) · AgentOps & evaluation (LangSmith · Langfuse) · agent security & guardrails · frameworks incl. LangChain, Langgraph, CrewAI, OpenAI Agents SDK & LlamaIndex
 
-### DataEngineering project - Netflix movies pipeline
+---
 
+## Projects
 
-This project is about Netflix movie data analysis. This project looks at the Netflix movie data and recommends good movies for the users. The recommendations for the movies are based on movie ratings and also on the number of votes made by other users. The recommendations also provide suggestions on top movies by genre. [![MyPortfolio Badge](https://img.shields.io/badge/githubrepo-8A2BE2)](https://github.com/amohan601/dataengineering-netflix-movies)
+### 🤖 Agentic & LLM Systems
 
-##### Technologies used
-<li> DAG/Pipeline - Mage AI </li>
-<li> Transformation - Pyspark jobs </li>
-<li> Resource creation - Terraform  </li>
-<li> Cloud - GCP  </li>
+#### 🧭 [Rural Healthcare Navigator](https://github.com/amohan601/rural-healthcare-navigator) — *flagship*
+Multi-agent **LangGraph** system that helps rural patients find providers, understand symptoms, and prepare for visits. Supervisor-pattern agent graph (triage, resource finder, insurance checker, visit prep), **RAG over Qdrant**, tool-calling agents (geocoding + provider registries), structured output, and human-in-the-loop review.
+`Python` · `LangChain` `LangGraph` · `RAG` · `Qdrant` · `FastAPI` · `Streamlit`
 
+#### 📄 [LLM Insurance Benefit Reader](https://github.com/amohan601/llm-insurancebenefit-reader)
+LLM-powered extraction that reads insurance benefit documents and returns structured, queryable data.
+<!-- CONFIRM one detail: model/approach + what the structured output is (e.g. plan name, coverage %, deductibles) -->
+`Python` · `LLM` · `structured output`
 
-### Languages and Tools:
+<!-- ============================================================
+     ➕ ADD A NEW AGENTIC PROJECT HERE
+     Copy the block below, uncomment it, and fill it in.
+     Keep the newest / strongest project directly under the flagship.
 
-[![My Skills](https://skillicons.dev/icons?i=aws,java,nodejs,py,go,kafka,mongodb,maven,postgres,postman,docker,eclipse,visualstudio,git,jenkins,kubernetes,openshift,sklearn&perline=20)](https://skillicons.dev)
+#### [emoji] [Project Name](https://github.com/amohan601/REPO-NAME)
+One or two lines: what it does + the agentic pattern (orchestration framework,
+which agents/tools, memory, retrieval, eval — whatever makes it distinctive).
+`Python` · `LangGraph` · `Tool 2` · `Tool 3`
 
+     ============================================================ -->
 
+### 📊 Data & ML
 
+#### 🧠 [ADHD Prediction — Kaggle Datathon 2025](https://github.com/amohan601/kaggle-datathon-2025)
+Supervised ML predicting ADHD in women from a human brain-mapping dataset.
+`Python` · `scikit-learn` · `pandas` · `Jupyter`
+
+#### 🎬 [Netflix Movies Data Pipeline](https://github.com/amohan601/dataengineering-netflix-movies)
+Batch data-engineering pipeline analyzing Netflix movie data with rating/vote-based recommendation logic.
+`Mage AI` · `PySpark` · `Terraform` · `GCP`
+
+---
+
+## Tech Stack
+<!-- Living list — add tools here as new projects introduce them (e.g. Bedrock, RAGAS, Presidio, MCP). -->
+
+**AI / ML & LLM Systems**
+LangGraph · LangChain · Retrieval-Augmented Generation (RAG) · Qdrant (vector DB) · tool-calling / function calling · structured output · multi-agent orchestration · scikit-learn · pandas · NumPy
+
+**Cloud & Data**
+AWS (Lambda · Step Functions · SQS · API Gateway · Glue · S3 · CloudFormation) · Apache Kafka · PySpark · ETL / ELT · Terraform · GCP
+
+**Languages**
+Java · Python · Node.js · Go · SQL
+
+**Backend & Infra**
+Spring Boot · microservices · REST APIs · Docker · Kubernetes · OpenShift · PostgreSQL · MongoDB · Jenkins · Git
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,gcp,java,python,nodejs,go,spring,kafka,postgres,mongodb,docker,kubernetes,terraform,git" alt="tech stack icons" />
+</p>
+
+---
+
+## Connect
+[LinkedIn](https://linkedin.com/in/anju-mohan) · [Portfolio](https://amohan601.github.io/)
+
+<!-- OPTIONAL: uncomment for a stats card
+![Anju's GitHub stats](https://github-readme-stats.vercel.app/api?username=amohan601&show_icons=true&hide_border=true)
+-->
