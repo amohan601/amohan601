@@ -15,7 +15,7 @@ Senior engineer with 10+ years designing large-scale, cloud-native data and appl
 For the past year I've been applying that foundation to AI: multi-agent orchestration with **LangChain**, **LangGraph**, **retrieval-augmented generation (RAG)** over vector stores, tool-calling agents, and structured LLM output. My focus now is productionizing LLM systems — deployment, evaluation, and observability.
 
 - 🏥 Currently: Senior Cloud & Data Engineer @ HCSC
-- 🎓 Georgia Tech — <!-- CONFIRM: e.g. "M.S., Machine Learning" if accurate; otherwise "Georgia Tech Alum" -->
+- 🎓 Georgia Tech — M.S. Computer Science with a specialization in Machine Learning
 - ☁️ AWS Certified
 - 🔭 Currently learning —  MCP & A2A protocols · Agentic RAG · multi-agent patterns (Supervisor · Swarm · Mesh) · AgentOps & evaluation (LangSmith · Langfuse) · agent security & guardrails · frameworks incl. LangChain, Langgraph, CrewAI, OpenAI Agents SDK & LlamaIndex
 
